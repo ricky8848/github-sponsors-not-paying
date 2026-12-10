@@ -48,3 +48,16 @@ MIT © ricky8848
 ---
 
 **Keywords**: github sponsors not paying, github sponsors payment problem, github sponsors bug fix, github sponsors money missing, sponsors donation not received
+
+
+## 💝 支持这个项目 (Support This Project)
+
+如果这个项目帮到了你，欢迎扫码支持开发者：
+
+**支付宝 (Alipay):**
+![支付宝收款码](payment-qrcodes/alipay.png)
+
+**微信支付 (WeChat Pay):**
+![微信收款码](payment-qrcodes/wechat.png)
+
+*0% 平台手续费 - 直接支持开源开发者*
